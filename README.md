@@ -1,8 +1,9 @@
-# Bank Management System (C++ / OOP)
+# Bank Management System | C++
 
-A console-based **bank management system** written in modern C++ with a clean, layered, object-oriented design.
-It started as a single procedural `.cpp` file and grew into a multi-module application with clients, users & permissions,
-transfers, an ATM, and a currency exchange module, all rendered with one unified console UI.
+A Windows console application built in C++ to explore object-oriented programming, modular design, and the organization of a growing codebase.
+It began as a single procedural `.cpp` file and evolved into a multi-module application with client and user management, permissions, transactions, an ATM, and currency exchange.
+
+> **Project scope:** This is an educational project, not production banking software. It uses local text-file storage and includes documented security and testing limitations. See [Known limitations](#known-limitations) before using it.
 
 <p align="center">
   <img src="docs/project-infographic.png" alt="Project overview" width="560">
@@ -25,7 +26,7 @@ transfers, an ATM, and a currency exchange module, all rendered with one unified
 **Transactions**: deposit, withdraw, total balances, **transfer between accounts** with a persistent **Transfer Log**.
 
 **Users & access control**: add / list / update / delete / find users, per-user permissions (bitmask),
-**Login Register** (who logged in and when), limited login attempts, basic password encryption.
+**Login Register** (who logged in and when), limited login attempts, and a learning-level password transformation (not secure).
 
 **ATM**
 - Quick withdrawal and normal withdrawal (multiples of 5)
