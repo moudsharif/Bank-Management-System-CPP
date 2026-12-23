@@ -162,9 +162,12 @@ To unlock an ATM account, delete its line from `ATMLockedAccounts.txt`.
 
 - Windows only (console API calls and MSVC extensions).
 - Data lives in plain-text files; there is no database.
-- Password "encryption" is a simple character shift for learning purposes. It is **not** secure. Use salted hashing (for example bcrypt or Argon2) in a real system.
+- Password "encryption" is a simple character shift for learning purposes. It is **not** secure.
+- The login register stores a reversibly transformed copy of each user's password and displays it in the register. This is unsafe by design and must be removed before any real-world use.
 - Client PINs are stored as plain text in the sample design.
 - No automated tests yet.
+
+**Do not use real passwords, PINs, client records, or other sensitive data with this project.** The sample credentials are for local demonstration only.
 
 ## Roadmap
 
