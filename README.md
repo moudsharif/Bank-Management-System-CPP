@@ -62,7 +62,6 @@ Real output of the application (sample data):
 | Last Name       : Hassan                                     |
 | Email           : layla.hassan@example.com                   |
 | Phone           : 01011110001                                |
-| PIN Code        : 1234                                       |
 | Balance         : $5200.00                                   |
 +--------------------------------------------------------------+
 
